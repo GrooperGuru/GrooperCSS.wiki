@@ -34,16 +34,17 @@ Sections and Tables will nest and space appropriately, and adjust the margin and
 ## Custom Classes
 | Class Name | Functionality | Section |Table|Field|
 |------------|---------------|---------|-----|-----|
-|[[Half]](/Half)|Makes an element half the size of it's parent cotainer|x|x|x|
-|TwoThirds|Makes an element Two the size of it's parent cotainer|x|x|x|
-|Third|Makes an element one third the size of it's parent cotainer|x|x|x|
-|Quarter|Makes an element one fourth the size of it's parent cotainer|x|x|x|
-|Fifth|Makes an element one fifth the size of it's parent cotainer|x|x|x|
-|NoLabel|Make removes an elements caption or label|x|x|x|
-|NoBorder|Removes the border padding an margin from and element|x|x| |
-|Secure|Makes a field blur until the cursor is inside the field| | |x|
-|Banner|Makes a large, full width, and centered within it's container| | |x|
-|SoftError|Makes the errored state of the field use a soft yellow cholorscheme| | |x|
+|[Column](/StevenRotelli/GrooperCSS/wiki/Column)|Changes the layout to columns and stacks elements top to bottom|x|x||x|
+|[Half](SteveRotelli/GrooperCSS/wiki/)|Makes an element half the size of it's parent cotainer||x|x|x|
+|TwoThirds|Makes an element Two the size of it's parent cotainer||x|x|x|
+|Third|Makes an element one third the size of it's parent cotainer||x|x|x|
+|Quarter|Makes an element one fourth the size of it's parent cotainer||x|x|x|
+|Fifth|Makes an element one fifth the size of it's parent cotainer||x|x|x|
+|NoLabel|Make removes an elements caption or label||x|x|x|
+|NoBorder|Removes the border padding an margin from and element||x|x| |
+|Secure|Makes a field blur until the cursor is inside the field|| | |x|
+|Banner|Makes a large, full width, and centered within it's container|| | |x|
+|SoftError|Makes the errored state of the field use a soft yellow cholorscheme|| | |x|
 
 
 
