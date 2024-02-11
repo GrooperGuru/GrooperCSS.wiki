@@ -34,7 +34,7 @@ Sections and Tables will nest and space appropriately, and adjust the margin and
 ## Custom Classes
 | Class Name | Functionality | Section |Table|Field|
 |------------|---------------|---------|-----|-----|
-|Half|Makes an element half the size of it's parent cotainer|x|x|x|
+|[[Half]](/Half)|Makes an element half the size of it's parent cotainer|x|x|x|
 |TwoThirds|Makes an element Two the size of it's parent cotainer|x|x|x|
 |Third|Makes an element one third the size of it's parent cotainer|x|x|x|
 |Quarter|Makes an element one fourth the size of it's parent cotainer|x|x|x|
