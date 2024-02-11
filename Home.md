@@ -12,13 +12,40 @@ Then the node can be referenced in the **Included Style Sheets** property of you
 
 ![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/18e338af-2b6f-4f3d-9952-fbec1e969606)
 
-By default we start with a flex-row layout, and a nice border with some hover, and focus colors.
+By default we start with a flex-row layout, and a nice border with some hover and focus colors.
 
 ![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/afe801a1-7526-4d42-ad01-711fd470bd87)
 
-Out of the box this CSS handles the following challanges for you
+Out of the box this CSS handles the following challanges for you:
 
-## Caption
+### Caption Spacing 
+
+This ensures elements don't fall on the same line as captions when nested, in sections
+
+![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/c119ad5b-f3fd-4292-96cd-15a53162fdbf)
+
+### Nested Spaces
+
+Sections and Tables will nest and space appropriately, and adjust the margin and padding. 
+
+![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/b155c094-0eaa-4006-a8ce-1b123668b8e9)
+
+
+## Custom Classes
+| Class Name | Functionality | Section |Table|Field|
+|------------|---------------|---------|-----|-----|
+|Half|Makes an element half the size of it's parent cotainer|x|x|x|
+|TwoThirds|Makes an element Two the size of it's parent cotainer|x|x|x|
+|Third|Makes an element one third the size of it's parent cotainer|x|x|x|
+|Quarter|Makes an element one fourth the size of it's parent cotainer|x|x|x|
+|Fifth|Makes an element one fifth the size of it's parent cotainer|x|x|x|
+|NoLabel|Make removes an elements caption or label|x|x|x|
+|NoBorder|Removes the border padding an margin from and element|x|x| |
+|Secure|Makes a field blur until the cursor is inside the field| | |x|
+|Banner|Makes a large, full width, and centered within it's container| | |x|
+|SoftError|Makes the errored state of the field use a soft yellow cholorscheme| | |x|
+
+
 
 
 
