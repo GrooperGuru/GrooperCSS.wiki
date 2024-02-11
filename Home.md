@@ -1,4 +1,4 @@
-Welcome to the GrooperCSS wiki!
+# Welcome to the GrooperCSS wiki!
 
 This CSS was created as a means of rapidly changing the layout of Grooper Data Models by using the CSS class property of the Data Element as shown here.
 
@@ -16,6 +16,9 @@ By default we start with a flex-row layout, and a nice border with some hover, a
 
 ![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/afe801a1-7526-4d42-ad01-711fd470bd87)
 
+Out of the box this CSS handles the following challanges for you
+
+## Caption
 
 
 
