@@ -1,4 +1,4 @@
-# Welcome to the GrooperCSS wiki!
+## Welcome to the GrooperCSS wiki!
 
 This CSS was created as a means of rapidly changing the layout of Grooper Data Models by using the CSS class property of the Data Element as shown here.
 
