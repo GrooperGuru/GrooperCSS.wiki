@@ -15,6 +15,10 @@ Then, this node can be referenced in the **Included Style Sheets** property of y
 
 <img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/18e338af-2b6f-4f3d-9952-fbec1e969606" width=50%/>
 
+---
+
+## Preview
+
 By default we start with a flex-row layout, and a nice border with some hover and focus colors.
 
 <img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/afe801a1-7526-4d42-ad01-711fd470bd87" width=75%/>
