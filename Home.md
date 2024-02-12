@@ -7,7 +7,8 @@ Every major component such as captions, page navigators, inputs have been given 
 
 ## Usage
 
-You can get started by pasting the contents of the [Boilerplate.css]() in the **Style Sheet** property of your DataModel. Alternatively you can now add resource files to Grooper, and add the [Boilerplate.css]() to your Grooper project. as shown.
+You can get started by pasting the contents of the [Boilerplate.css](https://github.com/StevenRotelli/GrooperCSS/archive/refs/tags/v1.0.0.zip) in the **Style Sheet** property of your DataModel. Alternatively you can now add resource files to Grooper, and add the [Boilerplate.css]
+(https://github.com/StevenRotelli/GrooperCSS/archive/refs/tags/v1.0.0.zip) to your Grooper project. as shown.
 
 <img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/dfd86237-5b3f-46c5-80a6-faee5b0fa3fa" width=25%/>
 
@@ -29,13 +30,13 @@ This ensures elements don't fall on the same line as captions when nested, in se
 
 ### Nested Spaces
 
-Sections and Tables will nest and space appropriately, and adjust the margin and padding. 
+Sections and Tables will nest and space appropriately, and adjust the margin and padding.
 
 <img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/b155c094-0eaa-4006-a8ce-1b123668b8e9" width=50%/>
 
 ## Custom Classes
 
-### Special 
+### Special
 
 | Class Name | Functionality | DataModel | Section |Table|Field|
 |------------|---------------|-----------|---------|-----|-----|
