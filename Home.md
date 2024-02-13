@@ -29,7 +29,7 @@ Out of the box this CSS handles the following challanges for you:
 
 This ensures elements don't fall on the same line as captions when nested, in sections.
 
-<img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/c119ad5b-f3fd-4292-96cd-15a53162fdbf" width=25%/>
+<img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/c119ad5b-f3fd-4292-96cd-15a53162fdbf" width=50%/>
 
 ### Nested Spaces
 
