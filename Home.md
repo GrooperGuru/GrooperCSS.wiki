@@ -49,13 +49,18 @@ Sections and Tables will nest and space appropriately, and adjust the margin and
 |[Secure](/StevenRotelli/GrooperCSS/wiki/Secure)|Makes a field blur until the cursor is inside the field| | | |✅|
 |[Banner](/StevenRotelli/GrooperCSS/wiki/Banner)|Makes a large, full width, and centered within it's container| | | |✅|
 |[SoftError](/StevenRotelli/GrooperCSS/wiki/SoftError)|Makes the errored state of the field use a soft yellow cholorscheme| | | |✅|
-
+|[Shy](/StevenRotelli/GrooperCSS/wiki/Shy)|**Column Only!** field label and input are as far away as possible| | | |✅|
 ### Size Classes
 
 | Class Name | Functionality | DataModel | Section |Table|Field|
 |------------|---------------|-----------|---------|-----|-----|
 |Half|Makes an element half the size of it's parent cotainer| |✅|✅|✅|
+|OneThird|Makes an element one third the size of it's parent cotainer| |✅|✅|✅|
 |TwoThirds|Makes an element Two the size of it's parent cotainer| |✅|✅|✅|
-|Third|Makes an element one third the size of it's parent cotainer| |✅|✅|✅|
-|Quarter|Makes an element one fourth the size of it's parent cotainer| |✅|✅|✅|
-|Fifth|Makes an element one fifth the size of it's parent cotainer| |✅|✅|✅|
+|OneFourth|Makes an element one fourth the size of it's parent cotainer| |✅|✅|✅|
+|ThreeFourths|Makes an element one fourth the size of it's parent cotainer| |✅|✅|✅|
+|OneFifth|Makes an element one fifth the size of it's parent cotainer| |✅|✅|✅|
+|TwoFifths|Makes an element two fifths the size of it's parent cotainer| |✅|✅|✅|
+|ThreeFifths|Makes an element three fifths the size of it's parent cotainer| |✅|✅|✅|
+|FourFifths|Makes an element three fifths the size of it's parent cotainer| |✅|✅|✅|
+
