@@ -43,14 +43,15 @@ Sections and Tables will nest and space appropriately, and adjust the margin and
 
 | Class Name | Functionality | DataModel | Section |Table|Field|
 |------------|---------------|-----------|---------|-----|-----|
-|[Column](/StevenRotelli/GrooperCSS/wiki/Column)|Changes layout to columns and stacks elements vertically.|✅|✅| |✅|
-|[NoLabel](/StevenRotelli/GrooperCSS/wiki/NoLabel)|Make removes an elements caption or label||✅|✅|✅|
-|[NoBorder](/StevenRotelli/GrooperCSS/wiki/NoBorder)|Removes the border padding an margin from and element| |✅|✅| |
-|[Secure](/StevenRotelli/GrooperCSS/wiki/Secure)|Makes a field blur until the cursor is inside the field| | | |✅|
-|[Banner](/StevenRotelli/GrooperCSS/wiki/Banner)|Makes a large, full width, and centered within it's container| | | |✅|
-|[SoftError](/StevenRotelli/GrooperCSS/wiki/SoftError)|Makes the errored state of the field use a soft yellow cholorscheme| | | |✅|
-|[AutoSize](/StevenRotelli/GrooperCSS/wiki/AutoSize)|Makes any scrollable elements grow vertically| | |✅| |
-|[Shy](/StevenRotelli/GrooperCSS/wiki/Shy)|**Column Only!** field label and input are as far away as possible| | | |✅|
+|[[Column]]|Changes layout to columns and stacks elements vertically.|✅|✅| |✅|
+|[[NoLabel]]|Make removes an elements caption or label||✅|✅|✅|
+|[[NoBorder]](/StevenRotelli/GrooperCSS/wiki/NoBorder)|Removes the border padding an margin from and element| |✅|✅| |
+|[[Secure]]|Makes a field blur until the cursor is inside the field| | | |✅|
+|[[Banner]]|Makes a large, full width, and centered within it's container| | | |✅|
+|[[SoftError]]|Makes the errored state of the field use a soft yellow cholorscheme| | | |✅|
+|[[AutoSize]]|Makes any scrollable elements grow vertically| | |✅| |
+|[[Shy]]|**Column Only!** field label and input are as far away as possible| | | |✅|
+
 ### Size Classes
 
 | Class Name | Functionality | DataModel | Section |Table|Field|
