@@ -1,0 +1,1 @@
+In order to hide labels and captions from the Grooper UI often require different CSS Selectors for each *Data Element*. This class allows you to reliably hide the label from Tables, Sections, Multi-Instance Sections, and Fields. 
