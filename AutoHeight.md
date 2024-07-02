@@ -1,4 +1,4 @@
-AutoSize is class that let's Grooper  ![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/6be944a7-7de9-4080-bd2d-e37c4295e9a1) Tables , with one or more multiline columns, grow vertically only as much as necessary. Out of the box, we have a table with *Item/Description*. This column is set to multiline, with 3 display lines.
+AutoHeight is class that let's Grooper  ![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/6be944a7-7de9-4080-bd2d-e37c4295e9a1) Tables , with one or more multiline columns, grow vertically only as much as necessary. Out of the box, we have a table with *Item/Description*. This column is set to multiline, with 3 display lines.
 
 ![image](https://github.com/StevenRotelli/GrooperCSS/assets/95944145/3a847d8e-2bf1-4663-93b8-f09535aa781d)
 
