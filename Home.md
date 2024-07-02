@@ -49,7 +49,7 @@ Sections and Tables will nest and space appropriately, and adjust the margin and
 | [[Secure]] |Makes a field blur until the cursor is inside the field| | | |✅|
 | [[Banner]] |Makes a large, full width, and centered within it's container| | | |✅|
 | [[SoftError]] |Makes the errored state of the field use a soft yellow cholorscheme| | | |✅|
-| [[AutoSize]] |Makes any scrollable elements grow vertically| | |✅| |
+| [[AutoHeight]] |Makes any scrollable elements grow vertically| | |✅|✅|
 | [[Shy]] |**Column Only!** field label and input are as far away as possible| | | |✅|
 
 ### Size Classes
