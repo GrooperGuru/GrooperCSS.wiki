@@ -3,7 +3,17 @@ This CSS was created as a means of rapidly changing the layout of Grooper Data M
 <img src="https://github.com/StevenRotelli/GrooperCSS/assets/95944145/bb93b7f1-013e-4104-83b1-5887cbf007f0" width=50%/>
 
 It also starts you off with coloring, hover and click effects, and layout that automatically takes the full width of the DataPanel. 
-Every major component such as captions, page navigators, inputs have been given a flex-order, for dynamic reording.
+Every major component such as captions, page navigators, inputs have been given a flex-order of 1, for designers to easily reorder parts.
+
+```CSS
+.DataTable {
+   order: 3;
+}
+
+.DataSection > .SomeField > input { 
+   order: 0;
+}
+```
 
 ## Usage
 
