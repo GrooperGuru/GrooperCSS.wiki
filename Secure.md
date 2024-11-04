@@ -1,5 +1,3 @@
-The Secure CSS class blurs a DataField's input until the a use is actively inside the field.
-
 ### Applies to:
 
 | DataModel | Section |Table|Field|
@@ -8,3 +6,4 @@ The Secure CSS class blurs a DataField's input until the a use is actively insid
 
 ### Example:
 
+![image](https://github.com/user-attachments/assets/e2b90e84-985f-4676-811b-4edd2bfbaef4)
