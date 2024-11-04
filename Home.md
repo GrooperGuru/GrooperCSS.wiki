@@ -56,7 +56,8 @@ Sections and Tables will nest and space appropriately, and adjust the margin and
 | [[Column]] |Changes layout to columns and stacks elements vertically.|✅|✅| |✅|
 | [[NoLabel]] |Make removes an elements caption or label||✅|✅|✅|
 | [[NoBorder]] |Removes the border padding an margin from and element| |✅|✅| |
-| [[Secure]] |Makes a field blur until the cursor is inside the field| | | |✅|
+| [[Blur]] |Makes a field blur until the cursor is inside the field| | | |✅|
+| [[Secure]] |Make all characterers appear as a disc until the cursor is inside the field| | | |✅|
 | [[Banner]] |Makes a large, full width, and centered within it's container| | | |✅|
 | [[SoftError]] |Makes the errored state of the field use a soft yellow cholorscheme| | | |✅|
 | [[AutoHeight]] |Makes any scrollable elements grow vertically| | |✅|✅|
