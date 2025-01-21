@@ -10,7 +10,7 @@ Every major component such as captions, page navigators, inputs have been given 
    order: 3;
 }
 
-.DataSection > .SomeField > input { 
+.DataSection > .SomeField > .DataValue{ 
    order: 0;
 }
 ```
